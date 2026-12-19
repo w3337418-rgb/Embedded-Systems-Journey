@@ -1,0 +1,37 @@
+# Keil MDK build output
+Objects/
+Listings/
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.dep
+*.crf
+*.d
+*.o
+*.obj
+*.lst
+*.s
+!*.S
+
+# Keil user-specific settings
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+*. bak
+
+# Common editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
